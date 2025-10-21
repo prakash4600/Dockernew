@@ -22,6 +22,6 @@ COPY --from=build /app/target/*.jar app.jar
 
 # Expose Spring Boot’s default port
 EXPOSE 8080
+ENV PORT 8080
+ENTRYPOINT ["java","-jar","/app/app.jar","--server.port=${PORT}"]
 
-# Command to run the Spring Boot app
-ENTRYPOINT ["java", "-jar", "app.jar"]
