@@ -10,7 +10,10 @@ public class UserController {
 
     private List<User> users = new ArrayList<>(List.of(
             new User(1L, "Alice", "alice@example.com"),
-            new User(2L, "Bob", "bob@example.com")
+            new User(2L, "Bob", "bob@example.com"),
+            new User(2L, "Bob1", "bob@example.com"),
+            new User(2L, "Bob2", "bob@example.com"),
+            new User(2L, "Bob3", "bob@example.com")
     ));
 
     @GetMapping
