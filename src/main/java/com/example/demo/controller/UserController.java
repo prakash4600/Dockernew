@@ -11,9 +11,9 @@ public class UserController {
     private List<User> users = new ArrayList<>(List.of(
             new User(1L, "Alice", "alice@example.com"),
             new User(2L, "Bob", "bob@example.com"),
-            new User(3L, "Bob1", "bob@example.com"),
-            new User(4L, "Bob2", "bob@example.com"),
-            new User(5L, "Bob3", "bob@example.com")
+            new User(3L, "Bob1", "bob@example1.com"),
+            new User(4L, "Bob2", "bob@example2.com"),
+            new User(5L, "Bob3", "bob@example3.com")
     ));
 
     @GetMapping
